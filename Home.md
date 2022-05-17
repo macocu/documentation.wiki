@@ -8,5 +8,7 @@ Here we list the software involved in the bilingual and monolingual data release
 - Bicleaner AI: https://github.com/bitextor/bicleaner-ai (models used: https://github.com/bitextor/bicleaner-ai-data/releases/tag/v1.0)
 - Monotextor: https://github.com/bitextor/monotextor/releases/tag/v1.0
 - Monocleaner: https://github.com/bitextor/monocleaner
+- ROAM: https://github.com/bitextor/biroamer
 - American/British English variant classifier: https://github.com/macocu/American-British-variety-classifier
 - DSI classification: https://github.com/macocu/DSI
+- Translation direction detection: ----
