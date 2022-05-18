@@ -6,7 +6,7 @@ the corpora. The tools and models used to produce the corpora released in this p
 - MaCoCu crawler: https://github.com/macocu/MaCoCu-crawler
   - Web crawler used to retrieve documents from Top Level Domains (TLD).
 - Bitextor: https://github.com/bitextor/bitextor/releases/tag/macocu-data-1
-  - Pipeline that aligns monolingual crawled documents into bitexts .
+  - Pipeline that aligns monolingual crawled documents into bitexts.
 - Bifixer: https://github.com/bitextor/bifixer
   - Tool to fix bitexts and tag near-duplicates for removal.
 - Bicleaner AI: https://github.com/bitextor/bicleaner-ai (models used: https://github.com/bitextor/bicleaner-ai-data/releases/tag/v1.0)
