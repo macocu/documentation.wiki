@@ -18,7 +18,7 @@ the corpora. The tools and models used to produce the corpora released in this p
 - Monocleaner: https://github.com/bitextor/monocleaner
   - Tool that aims to detect disfluent sentences in a monolingual corpus
 - ROAM: https://github.com/bitextor/biroamer
-  - Utility that will help you to ROAM (Random Omit Anonymize and Mix) your corpus. 
+  - Utility that will help you to ROAM (Random, Omit, Anonymize and Mix) your corpus and detect entities in text.
 - American/British English variant classifier: https://github.com/macocu/American-British-variety-classifier
   - A minimalistic spelling- and vocabulary-based American-vs-British variety classifier.
 - DSI classification: https://github.com/macocu/DSI
