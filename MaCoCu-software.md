@@ -1,9 +1,10 @@
-This is the documentation wiki for the MaCoCu project.
+The textual data included in the corpora built in MaCoCu project are obtained by mostly crawling the national top-level domains of the countries where the targeted languages are official.
 
-Here we list the software involved in the bilingual and monolingual data release performed on April 2022.
+Textual data is then processed with a monolingual and a parallel curation pipelines to produce the final version of
+the corpora. The tools and models used to produce the corpora released in this project are publicly available: 
 
 - MaCoCu crawler: https://github.com/macocu/MaCoCu-crawler
-  - Web crawler used to retrieve documents from the Internet
+  - Web crawler used to retrieve documents from Top Level Domains (TLD)
 - Bitextor: https://github.com/bitextor/bitextor/releases/tag/macocu-data-1
   - Pipeline that aligns monolingual crawled documents into bitexts 
 - Bifixer: https://github.com/bitextor/bifixer
