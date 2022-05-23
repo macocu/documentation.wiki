@@ -23,4 +23,5 @@ the corpora. The tools and models used to produce the corpora released in this p
   - A minimalistic spelling- and vocabulary-based American-vs-British variety classifier.
 - DSI classification: https://github.com/macocu/DSI
   - Tools for DSI classification tasks in MaCoCu project.
-- Translation direction detection: ----
+- Translation direction detection: https://github.com/RikVN/TranslationDirection
+  - Code for determining translation direction of parallel sentences
