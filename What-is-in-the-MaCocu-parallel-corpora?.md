@@ -111,11 +111,11 @@ Table 4: Comparison of MaCoCu parallel corpora based on rich metadata and genre 
 The results in Table 4 show:
 
 
-The distribution of English variants - percentage of texts identified as British or American (see Section “Language variety: British or American English?”).
-The translation direction
-The average length of English texts: the median length of English texts ranges from 170 to 300 words. Maltese dataset stands out here as well with generally longer texts than the rest.
-The diversity of sources: the number of web domains that cover more than 1% of texts and the percentage of texts that originate from these most frequent domains. We can see that most datasets have diverse sources, as the most frequent domains cover up to 38% of all texts. The datasets with the most diverse sources are Slovene-English MaCoCu-sl-en, Turkish-English MaCoCu-tr-en, Croatian-English MaCoCu-hr-en, and Bulgarian-English MaCoCu-bg-en. The dataset with the least diverse sources is the Maltese-English corpus, as 80% of its texts come from 13 most frequent websites. The most frequent web domain in this corpus is europarl.europa.eu, which is the source of 23% of all texts in the dataset.
-Genre distribution in datasets (see Section Genre distribution).
+* The distribution of English variants - percentage of texts identified as British or American (see section “Language variety: British or American English?”).
+* The translation direction (See section "Language Variety: British or American?"
+* The average length of English texts: the median length of English texts ranges from 170 to 300 words. Maltese dataset stands out here as well with generally longer texts than the rest.
+* The diversity of sources: the number of web domains that cover more than 1% of texts and the percentage of texts that originate from these most frequent domains. We can see that most datasets have diverse sources, as the most frequent domains cover up to 38% of all texts. The datasets with the most diverse sources are Slovene-English MaCoCu-sl-en, Turkish-English MaCoCu-tr-en, Croatian-English MaCoCu-hr-en, and Bulgarian-English MaCoCu-bg-en. The dataset with the least diverse sources is the Maltese-English corpus, as 80% of its texts come from 13 most frequent websites. The most frequent web domain in this corpus is europarl.europa.eu, which is the source of 23% of all texts in the dataset.
+* Genre distribution in datasets (see section "Genre distribution").
 
 
 
