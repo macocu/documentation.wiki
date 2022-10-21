@@ -27,7 +27,7 @@ Furthermore, after genre prediction, which was applied on the English side of th
 
 The sizes of datasets at each step are shown in Table 1.
 
-| Dataset      | Texts in original dataset | Texts in pre-processed dataset   | Texts with genre labels in post-processed dataset |
+| Dataset      | Texts in original dataset | Texts in pre-processed dataset   | Texts in post-processed dataset |
 |--------------|-----------------------|---------------------------------|-------------------------|
 | MaCoCu-sl-en | 286k                  | 102k                            | 91k                     |
 | MaCoCu-mt-en | 47k                   | 24k                             | 21k                     |
