@@ -79,6 +79,7 @@ When crawling, we do not distinguish at language variant level so, we end up hav
 
 Results are presented in Figure 2. The analysis showed that the British variant is more commonly used than the American variant in Slovene-English, Icelandic-English, Maltese-English and Croatian-English corpora. British English is especially present in the Maltese-English corpus, where it was detected in more than 60% of texts. In contrast, the American variant is more present in the Turkish-English, Bulgarian-English and Macedonian-English corpora. In 28% to 35% of texts either no variant was detected or there were signals of both variants.
 
+<img alt="British or American English in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/language-variety-classifier-macocu1.png" width=900 />
 
 Figure 2: Distribution of British and American English in English texts in MaCoCu parallel corpora.
 
@@ -91,11 +92,11 @@ The task was performed by fine-tuning XLM-Roberta-large based on sentence-level 
 
 Accuracy, in which the domain clearly played a crucial role, is presented in the following table: 
 
-
+<img alt="Translation direction in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/translation-direction-classifier-macocu1.png" width=900 />
 
 This was then applied to all MaCoCu corpora to obtain metadata that we added to the corpus. 
 
-
+<img alt="English as original in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/English-as-original-macocu1.png" width=900 />
 
 Whether more texts are originally written in English and were translated into the other language or vice versa. In most of the corpora, the texts were mostly originally written in the other language and translated into English. An exception to this is the Maltese-English MaCoCu-mt-en where almost 60% of texts were identified to be originally written in English.
 
@@ -103,10 +104,11 @@ Whether more texts are originally written in English and were translated into th
 
 We summarize the results on how corpora compare based on metadata from the corpus and genre distribution in the following table: 
 
+<img alt="Metadata analysis in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/metadata-genre-comparison-macocu1.png" width=900 />
 
-Table 2: Comparison of MaCoCu parallel corpora based on rich metadata and genre prediction.
+Table 4: Comparison of MaCoCu parallel corpora based on rich metadata and genre prediction.
 
-The results in Table 2 show:
+The results in Table 4 show:
 
 
 The distribution of English variants - percentage of texts identified as British or American (see Section “Language variety: British or American English?”).
