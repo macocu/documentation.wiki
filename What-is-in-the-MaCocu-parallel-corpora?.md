@@ -9,7 +9,6 @@ Most of the metadata and analysis performed as part of this work have required g
 
 | Dataset      | # sentences |  # texts | # sentences per text |
 |--------------|-----------------------|-----------------------|-----------------------|
-
 | MaCoCu-sl-en | 3M                  |286k                  |avg 10,4 |
 | MaCoCu-mt-en | 1M                  |47k                   |avg 21,2 |
 | MaCoCu-is-en | 0.35M               |40k                   |avg 6,4 |
