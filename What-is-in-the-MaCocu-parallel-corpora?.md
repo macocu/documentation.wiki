@@ -58,13 +58,13 @@ We manually annotated 150 texts to analyze the performance of the genre classifi
 |**Weighted AVG **| 0.93 | 0.92 | 0.92 |
 
 
-
 Table 3: The performance of our genre classifier based on manual annotation of a sample of MaCoCu corpora.
 
 ### Genre distribution
 
 
-Figure 3: The distribution of genres in MaCoCu parallel corpora.
+<img alt="Genre distribution MaCoCu Corpora" src="https://github.com/macocu/documentation/genre-distribution-macocu1.png" width=600 />
+Figure 1: The distribution of genres in MaCoCu parallel corpora.
 
 The analysis of genre distribution revealed interesting differences between the datasets. As shown in Figure 3, the genre class Information/Explanation is notably present in all corpora, covering 20-30% of texts. Prose/Lyrical is the least present genre, followed by Opinion/Argumentation, which is especially infrequent in the Turkish-English corpus. While Legal mostly covers up to 6% of the datasets, it was revealed to be much more present in the Maltese-English dataset, where almost a third of all texts are classified as Legal.
 
