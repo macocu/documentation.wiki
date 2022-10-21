@@ -52,6 +52,11 @@ We manually annotated 150 texts to analyze the performance of the genre classifi
 | Instruction |0.80                   | 1.00                            | 0.89                    |
 | Legal | 0.87                  | 0.93                            | 0.90                     |
 | Prose/Lyrical | 1.00                  | 1.00                            | 1.00                    |
+| | | |
+|Accuracy | | 0.92 | |
+|Macro AVG | 0.92 | 0.93 | 0.92 |
+|Weighted AVG | 0.93 | 0.92 | 0.92 |
+
 
 
 Table 3: The performance of our genre classifier based on manual annotation of a sample of MaCoCu corpora.
