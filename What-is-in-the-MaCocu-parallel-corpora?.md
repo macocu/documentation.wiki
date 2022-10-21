@@ -12,11 +12,11 @@ Most of the metadata and analysis performed as part of this work have required g
 
 | MaCoCu-sl-en | 3M                  |286k                  |avg 10,4 |
 | MaCoCu-mt-en | 1M                  |47k                   |avg 21,2 |
-| MaCoCu-is-en | 0.35M               |40k                   |avg 6,4|
-| MaCoCu-mk-en | 0.47M               |55k                   |avg 8,6|
+| MaCoCu-is-en | 0.35M               |40k                   |avg 6,4 |
+| MaCoCu-mk-en | 0.47M               |55k                   |avg 8,6 |
 | MaCoCu-tr-en | 10M                 |796k                  |avg 12,5 |
 | MaCoCu-bg-en | 3M                  | 287k                 |avg 10,4 |
-| MaCoCu-hr-en | 3M                  | 325k                 |avg 9,2|
+| MaCoCu-hr-en | 3M                  | 325k                 |avg 9,2 |
 
 Table 1: Sizes of parallel data in number of sentences and texts. 
 
@@ -37,6 +37,7 @@ The sizes of datasets at each step are shown in Table 1.
 | MaCoCu-tr-en | 796k                  | 213k                            | 194k                    |
 | MaCoCu-bg-en | 287k                  | 107k                            | 86k                     |
 | MaCoCu-hr-en | 325k                  | 102k                            | 92k                     |
+
 Table 1: Comparison of sizes of datasets (original number of texts, texts after pre-processing, and texts with final genre labels).
 
 ### Manual genre annotation analysis
