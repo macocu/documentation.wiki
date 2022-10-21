@@ -4,7 +4,7 @@
 
 ## From sentences to documents (texts)
 
-Most of the metadata and analysis performed as part of this work have required going from the MaCoCu sentence-based TMX files into a dataset of texts by merging sentences that belong to the same document. Sizes are shown in the following table. 
+Most of the metadata and analysis performed as part of this work have required going from the MaCoCu sentence-based TMX files into a dataset of texts by merging sentences that belong to the same document. Sizes are shown in the following table:  
 
 
 | Dataset      | # sentences |  # texts | # sentences per text |
@@ -25,7 +25,7 @@ Genre prediction requires longer chunks of text than sentences, that is why the 
 
 Furthermore, after genre prediction, which was applied on the English side of the datasets, we post-processed the results by discarding unreliable labels (“Other”, “Forum”, and labels predicted with low confidence).
 
-The sizes of datasets at each step are shown in Table 1.
+The sizes of datasets at each step are shown in Table 2.
 
 | Dataset      | Texts in original dataset | Texts in pre-processed dataset   | Texts in post-processed dataset |
 |--------------|-----------------------|---------------------------------|-------------------------|
@@ -43,8 +43,18 @@ Table 2: Comparison of sizes of datasets (original number of texts, texts after 
 
 We manually annotated 150 texts to analyze the performance of the genre classifier on the MaCoCu datasets. The results show that the classifier’s performance on the post-processed data is high, reaching 0.92 in terms of micro and macro F1 scores.
 
+|     | Precison | Recall   | F1 |
+|--------------|-----------------------|---------------------------------|-------------------------|
+| Information/Explanation | 0.90                 | 0.96                           | 0.93                     |
+| Promotion | 0.97                    | 0.91                             | 0.94                    |
+| Opinion/Argumentation | 0.91                    | 0.77                             | 0.83                     |
+| News | 1.00                   | 0.92                             | 0.96                     |
+| Instruction |0.80                   | 1.00                            | 0.89                    |
+| Legal | 0.87                  | 0.93                            | 0.90                     |
+| Prose/Lyrical | 1.00                  | 1.00                            | 1.00                    |
 
-Figure 1: The performance of our genre classifier based on manual annotation of a sample of MaCoCu corpora.
+
+Table 3: The performance of our genre classifier based on manual annotation of a sample of MaCoCu corpora.
 
 ### Genre distribution
 
