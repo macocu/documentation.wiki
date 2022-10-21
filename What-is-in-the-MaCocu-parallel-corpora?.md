@@ -1,4 +1,4 @@
-# What is in the MaCoCu parallel corpora? - Comparison of datasets based on genre, English variants and other metadata
+# A comparison of MaCoCu parallel datasets based on genre, English variants and other metadata
 
 [MaCoCu parallel corpora](https://www.clarin.si/repository/xmlui/discover?query=MaCoCu&filtertype=language&filter_relational_operator=equals&filter=English) contain rich metadata on the properties of texts. As part of the MaCoCu corpora evaluation, we analyse metadata such as English language variety, translation direction or average text length, etc. We also apply genre identification to the datasets to explore what kind of texts are included in MaCoCu corpora and how the datasets differ from each other.
 
