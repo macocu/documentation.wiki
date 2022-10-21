@@ -53,9 +53,9 @@ We manually annotated 150 texts to analyze the performance of the genre classifi
 | Legal | 0.87                  | 0.93                            | 0.90                     |
 | Prose/Lyrical | 1.00                  | 1.00                            | 1.00                    |
 | | | |
-|Accuracy | | 0.92 | |
-|Macro AVG | 0.92 | 0.93 | 0.92 |
-|Weighted AVG | 0.93 | 0.92 | 0.92 |
+|**Accuracy** | | 0.92 | |
+|**Macro AVG** | 0.92 | 0.93 | 0.92 |
+|**Weighted AVG **| 0.93 | 0.92 | 0.92 |
 
 
 
