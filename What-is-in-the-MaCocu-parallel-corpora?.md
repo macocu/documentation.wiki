@@ -37,7 +37,7 @@ The sizes of datasets at each step are shown in Table 1.
 | MaCoCu-bg-en | 287k                  | 107k                            | 86k                     |
 | MaCoCu-hr-en | 325k                  | 102k                            | 92k                     |
 
-Table 1: Comparison of sizes of datasets (original number of texts, texts after pre-processing, and texts with final genre labels).
+Table 2: Comparison of sizes of datasets (original number of texts, texts after pre-processing, and texts with final genre labels).
 
 ### Manual genre annotation analysis
 
