@@ -88,17 +88,17 @@ Figure 2: Distribution of British and American English in English texts in MaCoC
 
 In a parallel corpus, there is usually one side that corresponds to the original text and another that corresponds to a translation from the original text (not always!, both could be translations!). Assuming this, we perform translation direction identification at document level (texts) in MaCoCu corpora. 
 
-The task was performed by fine-tuning XLM-Roberta-large based on sentence-level input. A  gold standard was used: Europarl data for 20 languages, including Slovene and Bulgarian. For Slovene and Croatian, annotated MaCoCu data were produce. For evaluation, we had WMT data for Icelandic and Turkish. 
+The task was performed by fine-tuning XLM-Roberta-large based on sentence-level input. A gold standard was used: Europarl data for 20 languages, including Slovene and Bulgarian. For Slovene and Croatian, annotated MaCoCu data were produced. For evaluation, we had WMT data for Icelandic and Turkish. 
 
 Accuracy, in which the domain clearly played a crucial role, is presented in the following table: 
 
-<img alt="Translation direction in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/translation-direction-classifier-macocu1.png" width=900 />
+<img alt="Translation direction in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/translation-direction-classifier-macocu-1.png" width=900 />
 
 This was then applied to all MaCoCu corpora to obtain metadata that we added to the corpus. 
 
 <img alt="English as original in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/English-as-original-macocu1.png" width=900 />
 
-Whether more texts are originally written in English and were translated into the other language or vice versa. In most of the corpora, the texts were mostly originally written in the other language and translated into English. An exception to this is the Maltese-English MaCoCu-mt-en where almost 60% of texts were identified to be originally written in English.
+In most of the corpora, the texts were mostly originally written in the other language and translated into English. An exception to this is the Maltese-English MaCoCu-mt-en where almost 60% of texts were identified to be originally written in English.
 
 ## Comparison of MaCoCu parallel corpora
 
@@ -111,23 +111,24 @@ Table 4: Comparison of MaCoCu parallel corpora based on rich metadata and genre 
 The results in Table 4 show:
 
 
-* The distribution of English variants - percentage of texts identified as British or American (see section “Language variety: British or American English?”).
-* The translation direction (See section "Language Variety: British or American?"
+* The distribution of English variants - percentage of texts identified as British or American (see section "[Language variety: British or American English?](#language-variety-british-or-american-english)").
+* The translation direction (see section "[Translation direction: original or translation?](#translation-direction-original-or-translation)").
 * The average length of English texts: the median length of English texts ranges from 170 to 300 words. Maltese dataset stands out here as well with generally longer texts than the rest.
 * The diversity of sources: the number of web domains that cover more than 1% of texts and the percentage of texts that originate from these most frequent domains. We can see that most datasets have diverse sources, as the most frequent domains cover up to 38% of all texts. The datasets with the most diverse sources are Slovene-English MaCoCu-sl-en, Turkish-English MaCoCu-tr-en, Croatian-English MaCoCu-hr-en, and Bulgarian-English MaCoCu-bg-en. The dataset with the least diverse sources is the Maltese-English corpus, as 80% of its texts come from 13 most frequent websites. The most frequent web domain in this corpus is europarl.europa.eu, which is the source of 23% of all texts in the dataset.
-* Genre distribution in datasets (see section "Genre distribution").
+* Genre distribution in datasets (see section "[Genre distribution](#genre-distribution)").
 
 
 
 ## More info and reproducibility
 
-To perform a similar analysis or even to work on other tasks, you can download MaCoCu corpora from the [MaCoCu](https://macocu.eu/) website. 
+To perform a similar analysis or even work on other tasks, you can download MaCoCu corpora from the [MaCoCu](https://macocu.eu/) website. 
 
 More details on the analysis and genre classification, and the code, used for the experiments, are available here: https://github.com/TajaKuzman/Applying-GENRE-on-MaCoCu-bilingual
 
 Code for language variety is also available here: [American-vs-British variety classifier](https://github.com/macocu/American-British-variety-classifier)
 
 After the release of the second round of MaCoCu corpora, the analysis will be extended to new languages, and we plan to publish the extended analysis as a paper.
+
 ## Disclaimer
 
 The contents of this document are the sole responsibility of the members of the MaCoCu consortium, and do not necessarily reflect the opinion of the European Union.
