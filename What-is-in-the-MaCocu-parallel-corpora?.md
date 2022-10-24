@@ -75,7 +75,7 @@ Another interesting difference is related to the distribution of News and Promot
 ## Language variety: British or American English?
 
 
-When crawling, we do not distinguish at language variant level so, we end up having a mix of variants in MaCoCu parallel data. As useful metadata, we decided to distinguish, at least, the main English variants: British and American English. These were identified with the spelling- and vocabulary-based [American-vs-British variety classifier](https://github.com/macocu/American-British-variety-classifier). The classifier was run on the English side of the texts gathered from the bilingual corpus. 
+When crawling, we do not distinguish at language variant level, so we end up having a mix of variants in MaCoCu parallel data. As useful metadata, we decided to distinguish, at least, the main English variants: British and American English. These were identified with the spelling- and vocabulary-based [American-vs-British variety classifier](https://github.com/macocu/American-British-variety-classifier). The classifier was run on the English side of the texts gathered from the bilingual corpus. 
 
 Results are presented in Figure 2. The analysis showed that the British variant is more commonly used than the American variant in Slovene-English, Icelandic-English, Maltese-English and Croatian-English corpora. British English is especially present in the Maltese-English corpus, where it was detected in more than 60% of texts. In contrast, the American variant is more present in the Turkish-English, Bulgarian-English and Macedonian-English corpora. In 28% to 35% of texts either no variant was detected or there were signals of both variants.
 
