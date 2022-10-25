@@ -41,7 +41,7 @@ Table 2: Comparison of sizes of datasets (original number of texts, texts after 
 
 ### Manual genre annotation analysis
 
-We manually annotated 150 texts to analyze the performance of the genre classifier on the MaCoCu datasets. The results show that the classifier’s performance on the post-processed data is high, reaching 0.92 in terms of micro and macro F1 scores.
+We manually annotated 150 texts to analyze the performance of the genre classifier on the MaCoCu datasets. The results show that the classifier’s performance on the post-processed data is high, reaching 0.92 in terms of micro AVG F1 score and weighted AVG F1 score.
 
 |     | Precison | Recall   | F1 |
 |--------------|-----------------------|---------------------------------|-------------------------|
@@ -55,7 +55,7 @@ We manually annotated 150 texts to analyze the performance of the genre classifi
 | | | |
 |**Accuracy** | | 0.92 | |
 |**Macro AVG** | 0.92 | 0.93 | 0.92 |
-|**Weighted AVG **| 0.93 | 0.92 | 0.92 |
+|**Weighted AVG** | 0.93 | 0.92 | 0.92 |
 
 
 Table 3: The performance of our genre classifier based on manual annotation of a sample of MaCoCu corpora.
