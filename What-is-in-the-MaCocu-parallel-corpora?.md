@@ -67,7 +67,7 @@ Table 3: The performance of our genre classifier based on manual annotation of a
 
 Figure 1: The distribution of genres in MaCoCu parallel corpora.
 
-The analysis of genre distribution revealed interesting differences between the datasets. As shown in Figure 3, the genre class Information/Explanation is notably present in all corpora, covering 20-30% of texts. Prose/Lyrical is the least present genre, followed by Opinion/Argumentation, which is especially infrequent in the Turkish-English corpus. While Legal mostly covers up to 6% of the datasets, it was revealed to be much more present in the Maltese-English dataset, where almost a third of all texts are classified as Legal.
+The analysis of genre distribution revealed interesting differences between the datasets. As shown in Figure 1, the genre class Information/Explanation is notably present in all corpora, covering 20-30% of texts. Prose/Lyrical is the least present genre, followed by Opinion/Argumentation, which is especially infrequent in the Turkish-English corpus. While Legal mostly covers up to 6% of the datasets, it was revealed to be much more present in the Maltese-English dataset, where almost a third of all texts are classified as Legal.
 
 Another interesting difference is related to the distribution of News and Promotion. The analysis showed that almost half of the Macedonian-English dataset consists of News texts. This category is also very frequent in Maltese-English and Icelandic-English corpora. In contrast, in Slovene-English, Croatian-English, Turkish-English and Bulgarian-English datasets, there is less News, but much more Promotion, covering around 30-40% of the datasets.
 
@@ -94,9 +94,13 @@ Accuracy, in which the domain clearly played a crucial role, is presented in the
 
 <img alt="Translation direction in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/translation-direction-classifier-macocu-1.png" width=900 />
 
+Table 4: Accuracy on translation direction prediction
+
 This was then applied to all MaCoCu corpora to obtain metadata that we added to the corpus. 
 
 <img alt="English as original in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/English-as-original-macocu1.png" width=900 />
+
+Figure 3: Percentage of document pairs for which English was the source language in the MaCoCu parallel corpora
 
 In most of the corpora, the texts were mostly originally written in the other language and translated into English. An exception to this is the Maltese-English MaCoCu-mt-en where almost 60% of texts were identified to be originally written in English.
 
@@ -106,9 +110,9 @@ We summarize the results on how corpora compare based on metadata from the corpu
 
 <img alt="Metadata analysis in MaCoCu Corpora" src="https://github.com/macocu/documentation/blob/main/metadata-genre-comparison-macocu1.png" width=900 />
 
-Table 4: Comparison of MaCoCu parallel corpora based on rich metadata and genre prediction.
+Table 5: Comparison of MaCoCu parallel corpora based on rich metadata and genre prediction.
 
-The results in Table 4 show:
+The results in Table 5 show:
 
 
 * The distribution of English variants - percentage of texts identified as British or American (see section "[Language variety: British or American English?](#language-variety-british-or-american-english)").
